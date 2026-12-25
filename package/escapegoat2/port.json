@@ -1,0 +1,39 @@
+{
+    "attr": {
+        "arch": [
+            "aarch64"
+        ],
+        "desc": "Puzle-plataformas de MagicalTimeBean (2014), secuela de Escape Goat: mas de 100 salas, iluminacion dinamica y tu raton familiar. v1.7 final BYOF, confirmado en RG40XX H/Knulli: menu e in-game se ven. Necesitas tu copia Steam depot Linux 255342 en ports/escapegoat2/gamedata/. Solo ingles, mando completo. Mono/FNA aarch64 nativo, parche Rgba64 a Color en runtime.",
+        "exp": false,
+        "genres": [
+            "platformer",
+            "puzzle"
+        ],
+        "image": {
+            "covers": [
+                "cover.png"
+            ],
+            "screenshot": "screenshot.png",
+            "thumbnail": null,
+            "video": null
+        },
+        "inst": "Baja el depot Linux (download_depot 255340 255342) y copia TODO su contenido suelto en ports/escapegoat2/gamedata/. Requiere runtime Mono de PortMaster (se descarga solo con red la primera vez).",
+        "inst_md": null,
+        "porter": [
+            "Smok"
+        ],
+        "reqs": [],
+        "rtr": false,
+        "runtime": [
+            "mono-6.12.0.122-aarch64.squashfs"
+        ],
+        "title": "Escape Goat 2"
+    },
+    "items": [
+        "EscapeGoat2.sh",
+        "escapegoat2"
+    ],
+    "items_opt": null,
+    "name": "escapegoat2-v1.7.zip",
+    "version": 4
+}
